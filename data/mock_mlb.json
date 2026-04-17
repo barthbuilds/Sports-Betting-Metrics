@@ -1,0 +1,74 @@
+{
+  "games": [
+    {
+      "date": "2024-04-15",
+      "home_team": "Yankees",
+      "away_team": "Red Sox",
+      "home_odds": -133,
+      "away_odds": 110
+    },
+    {
+      "date": "2024-04-15",
+      "home_team": "Dodgers",
+      "away_team": "Giants",
+      "home_odds": -118,
+      "away_odds": -105
+    },
+    {
+      "date": "2024-04-16",
+      "home_team": "Cubs",
+      "away_team": "Cardinals",
+      "home_odds": 100,
+      "away_odds": -125
+    },
+    {
+      "date": "2024-04-16",
+      "home_team": "Mets",
+      "away_team": "Phillies",
+      "home_odds": -111,
+      "away_odds": -111
+    },
+    {
+      "date": "2024-04-17",
+      "home_team": "Angels",
+      "away_team": "A's",
+      "home_odds": -125,
+      "away_odds": 100
+    },
+    {
+      "date": "2024-04-17",
+      "home_team": "White Sox",
+      "away_team": "Tigers",
+      "home_odds": -105,
+      "away_odds": -118
+    },
+    {
+      "date": "2024-04-18",
+      "home_team": "Blue Jays",
+      "away_team": "Rays",
+      "home_odds": 100,
+      "away_odds": -125
+    },
+    {
+      "date": "2024-04-18",
+      "home_team": "Mariners",
+      "away_team": "Astros",
+      "home_odds": -118,
+      "away_odds": -105
+    },
+    {
+      "date": "2024-04-19",
+      "home_team": "Braves",
+      "away_team": "Mets",
+      "home_odds": -111,
+      "away_odds": -111
+    },
+    {
+      "date": "2024-04-19",
+      "home_team": "Phillies",
+      "away_team": "Nationals",
+      "home_odds": -125,
+      "away_odds": 100
+    }
+  ]
+}

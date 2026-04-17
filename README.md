@@ -1,0 +1,42 @@
+# Sports Bet Tracker
+
+A mock sports betting analytics dashboard. No real sportsbook integrations — all data is fictional and intended for demonstration.
+
+## Disclaimer
+
+This repository contains mock data only. It is not a real sportsbook, does not place wagers, and does not represent real odds.
+
+## Stack
+
+- Next.js 14 (App Router) + TypeScript
+- Tailwind CSS
+- Jest + ts-jest for tests
+- ESLint via `eslint-config-next`
+
+## Quickstart
+
+```bash
+npm install
+npm run dev    # http://localhost:3000
+npm test       # run unit tests
+npm run build  # production build
+```
+
+## Layout
+
+| Path                       | Purpose                                     |
+|----------------------------|---------------------------------------------|
+| `app/page.tsx`             | Landing page with NBA / MLB / NFL tiles     |
+| `app/bets/page.tsx`        | Bet/game table, optional `?sport=` filter   |
+| `app/api/bets/route.ts`    | `GET` games + bets, `POST` new bet (memory) |
+| `lib/mockData.ts`          | Loads mock JSON from `data/`                |
+| `data/mock_{nba,mlb,nfl}.json` | Seeded fixtures                         |
+| `__tests__/mockData.test.ts`   | Jest tests for the loader               |
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+MIT — see [LICENSE](LICENSE).

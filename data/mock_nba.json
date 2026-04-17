@@ -1,0 +1,74 @@
+{
+  "games": [
+    {
+      "date": "2024-04-15",
+      "home_team": "Lakers",
+      "away_team": "Warriors",
+      "home_odds": -118,
+      "away_odds": -105
+    },
+    {
+      "date": "2024-04-15",
+      "home_team": "Celtics",
+      "away_team": "Heat",
+      "home_odds": 110,
+      "away_odds": -133
+    },
+    {
+      "date": "2024-04-16",
+      "home_team": "Nuggets",
+      "away_team": "Clippers",
+      "home_odds": -111,
+      "away_odds": -111
+    },
+    {
+      "date": "2024-04-16",
+      "home_team": "Bucks",
+      "away_team": "Bulls",
+      "home_odds": 100,
+      "away_odds": -125
+    },
+    {
+      "date": "2024-04-17",
+      "home_team": "Knicks",
+      "away_team": "76ers",
+      "home_odds": -133,
+      "away_odds": 110
+    },
+    {
+      "date": "2024-04-17",
+      "home_team": "Thunder",
+      "away_team": "Suns",
+      "home_odds": -118,
+      "away_odds": -105
+    },
+    {
+      "date": "2024-04-18",
+      "home_team": "Mavericks",
+      "away_team": "Rockets",
+      "home_odds": -111,
+      "away_odds": -111
+    },
+    {
+      "date": "2024-04-18",
+      "home_team": "Pelicans",
+      "away_team": "Hawks",
+      "home_odds": 100,
+      "away_odds": -125
+    },
+    {
+      "date": "2024-04-19",
+      "home_team": "Hornets",
+      "away_team": "Pacers",
+      "home_odds": -118,
+      "away_odds": -105
+    },
+    {
+      "date": "2024-04-19",
+      "home_team": "Nets",
+      "away_team": "Knicks",
+      "home_odds": -111,
+      "away_odds": -111
+    }
+  ]
+}
