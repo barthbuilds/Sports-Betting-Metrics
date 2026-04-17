@@ -1,4 +1,5 @@
 import { loadAllGames, type Sport } from '@/lib/mockData';
+import BetsClient from './BetsClient';
 
 type SearchParams = { sport?: string };
 
@@ -18,7 +19,9 @@ export default function BetsPage({ searchParams }: { searchParams: SearchParams 
       <h1 className="mb-6 text-3xl font-bold">
         Bets{filter ? ` — ${filter.toUpperCase()}` : ''}
       </h1>
-      <table className="w-full border-collapse text-sm">
+
+      <h2 className="mb-2 text-lg font-semibold text-gray-700">Upcoming games</h2>
+      <table className="mb-4 w-full border-collapse text-sm">
         <thead>
           <tr className="border-b border-gray-300 text-left">
             <th className="py-2">Sport</th>
@@ -42,6 +45,8 @@ export default function BetsPage({ searchParams }: { searchParams: SearchParams 
           ))}
         </tbody>
       </table>
+
+      <BetsClient games={all} />
     </main>
   );
 }

@@ -22,16 +22,24 @@ npm test       # run unit tests
 npm run build  # production build
 ```
 
+## Features
+
+- **Landing** — pick a sport (NBA / MLB / NFL).
+- **Bets page** — sees upcoming mock games; adds bets via form (sport, matchup, side, stake); bets persist in `localStorage` across reloads; remove individual bets or clear all.
+
 ## Layout
 
-| Path                       | Purpose                                     |
-|----------------------------|---------------------------------------------|
-| `app/page.tsx`             | Landing page with NBA / MLB / NFL tiles     |
-| `app/bets/page.tsx`        | Bet/game table, optional `?sport=` filter   |
-| `app/api/bets/route.ts`    | `GET` games + bets, `POST` new bet (memory) |
-| `lib/mockData.ts`          | Loads mock JSON from `data/`                |
-| `data/mock_{nba,mlb,nfl}.json` | Seeded fixtures                         |
-| `__tests__/mockData.test.ts`   | Jest tests for the loader               |
+| Path                       | Purpose                                              |
+|----------------------------|------------------------------------------------------|
+| `app/page.tsx`             | Landing page with NBA / MLB / NFL tiles              |
+| `app/bets/page.tsx`        | Server component: games table, renders `BetsClient`  |
+| `app/bets/BetsClient.tsx`  | Client component: bet entry form + localStorage list |
+| `app/api/bets/route.ts`    | `GET` games + bets, `POST` new bet (in-memory demo)  |
+| `lib/mockData.ts`          | Loads mock JSON from `data/`                         |
+| `lib/bets.ts`              | Bet type + `validateBet` + localStorage helpers      |
+| `data/mock_{nba,mlb,nfl}.json` | Seeded fixtures                                  |
+| `__tests__/mockData.test.ts`   | Jest tests for the data loader                   |
+| `__tests__/bets.test.ts`       | Jest tests for bet validation                    |
 
 ## Contributing
 
